@@ -79,7 +79,7 @@ See [Updates](settings.md#updates).
 - **The title bar** — the arrows at its left go back and forward; at its right, the theme button switches the
   theme (the system's, light, dark), and the **AI tasks** button beside it shows the work running and what failed —
   see [The AI tasks panel](ai-providers.md#the-ai-tasks-panel).
-- **Help** — the **?** beside a page's title opens that page's help.
+- **Help** in the sidebar opens this guide. The **?** beside a page's title opens help for that page.
 
 ## The tray
 

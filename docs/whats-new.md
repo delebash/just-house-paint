@@ -1,5 +1,9 @@
 # What's new
 
+## v0.2.2
+
+- **Help** in the sidebar opens Getting Started.
+
 ## v0.2.1
 
 - Just House Paint has new startup artwork and a cream-on-navy paintbrush logo.
