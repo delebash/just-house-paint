@@ -117,6 +117,7 @@ function isFile(p) {
 /** installLlm's arguments: this app's AI data (app-structure §8). */
 const llmArgs = (db, dataDir) => ({
   db,
+  sourceRoot: SOURCE_ROOT,
   // Always: without it the engine and the models land outside the data folder.
   dataDir,
   // Names this app in the family's cache registry, so the next app installed can offer to share

@@ -27,21 +27,15 @@
     <!-- The boot plate — shown before the JavaScript runs, so start-up is never a blank window
          (app-structure §11: no spinner, ever). It is the SAME image, with the same fit, as the
          layout's warm-start splash (layouts/MainLayout.vue .splash), so start-up is one
-         continuous picture: this plate → the splash (while a model warms) → the app. App.vue
-         removes it when Vue mounts; the boot file removes it if start-up fails. Dark follows the
-         system's preference (prefers-color-scheme): the app's own theme is in its settings, not
-         known before the JavaScript runs. color-scheme: light dark lets the image (its own
-         @media rules) take the same preference. The colours are tokens.css's --bg. -->
+         continuous picture. App.vue
+         removes it when Vue mounts; the boot file removes it if start-up fails. -->
     <style>
-      #app-boot { position: fixed; inset: 0; z-index: 9999; overflow: hidden; background: #fafaf7; color-scheme: light dark; }
-      #app-boot img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; color-scheme: light dark; }
-      @media (prefers-color-scheme: dark) {
-        #app-boot { background: #1a1c1a; }
-      }
+      #app-boot { position: fixed; inset: 0; z-index: 9999; overflow: hidden; background: #293e4d; }
+      #app-boot img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: fill; }
     </style>
   </head>
   <body>
-    <div id="app-boot"><img src="./src/assets/splash-plate.svg" alt="" /></div>
+    <div id="app-boot"><img src="./src/assets/splash-plate.jpg" alt="" /></div>
     <!-- quasar:entry-point -->
   </body>
 </html>

@@ -6,6 +6,17 @@
    height:100% chain (NEVER 100vh), one scroller per area, every control sized to its content, and every colour,
    font and size from tokens.css (app-structure §4, §17). */
 
+/* Match the artwork's fit and background in index.html. */
+.jhp-boot-splash { background: #293e4d; }
+.jhp-boot-splash .splash__plate { object-fit: fill; }
+.jhp-boot-splash .splash__strip {
+  margin-bottom: 7vh;
+  padding: 12px 16px;
+  border-radius: var(--r-card);
+  background: var(--surface-2);
+  color: var(--ink);
+}
+
 /* ── a paint's swatch — the Parts tab's rows, the Colors tab's chosen paint, "On this wall" and "On
    it now" (one rule: a copy scoped to the Parts tab left the Colors tab's 0 × 0 — the visual review,
    2026-10-20). A block, so it keeps its size in a line of text too. --none is "no color": the

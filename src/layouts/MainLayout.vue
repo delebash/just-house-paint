@@ -25,7 +25,8 @@ import {
 import { computed, onBeforeUnmount, onMounted, watch } from "vue";
 import { useI18n } from "vue-i18n";
 import { useRouter } from "vue-router";
-import splashPlate from "../assets/splash-plate.svg";
+import appMark from "../assets/app-mark.png";
+import splashPlate from "../assets/splash-plate.jpg";
 import TitleBar from "../components/TitleBar.vue";
 import { onShellEvent, setContextMenuLabels, setKeepRunning, setTrayLabels } from "../services/native.js";
 import { usePaintsStore } from "../stores/paints.js";
@@ -106,7 +107,7 @@ onBeforeUnmount(() => {
     <q-drawer :model-value="true" side="left" behavior="desktop" :width="NAV_WIDTH">
       <nav class="shell__nav">
         <div class="shell__brand">
-          <span class="brand-mark">{{ t("app.mark") }}</span>
+          <img class="brand-mark" :src="appMark" alt="" />
           <span class="brand-name">{{ t("app.name") }}</span>
         </div>
         <!-- role="none": QList is a list by default, and its children here are links, a button and a separator, never
@@ -165,7 +166,7 @@ onBeforeUnmount(() => {
 
     <!-- The warm-start splash — this app's plate (keep the image and its fit in step with
          index.html's #app-boot), the kit's load group inside it. -->
-    <div v-if="warmModelId" class="splash">
+    <div v-if="warmModelId" class="splash jhp-boot-splash">
       <img class="splash__plate" :src="splashPlate" alt="" />
       <div class="splash__strip">
         <BootModelLoad />

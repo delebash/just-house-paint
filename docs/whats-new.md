@@ -1,5 +1,11 @@
 # What's new
 
+## v0.2.1
+
+- Just House Paint has new startup artwork and a cream-on-navy paintbrush logo.
+- The startup artwork fills the window.
+- Source checkouts can find shared AI caches after a folder rename.
+
 ## v0.2.0
 
 - **Cancel on the start screen no longer strands you.** Cancelling the model's load at start-up left the start
